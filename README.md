@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Hi,%20I'm%20Safi!&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Machine%20Learning%20Engineer%20%7C%20Data%20Scientist&descAlignY=58&descSize=18" width="100%"/>
+<img src="./assets/welcome.svg" width="100%" alt="Welcome, I'm Safi"/>
 
 <br/>
 
@@ -31,9 +31,11 @@
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🧠 About Me
+
+<img src="./assets/terminal.svg" width="100%" alt="Terminal introducing Safi"/>
 
 I'm a **Machine Learning Engineer and Data Scientist** passionate about transforming data into meaningful insights and building intelligent applications that solve real-world problems.
 
@@ -45,7 +47,7 @@ I work across the machine learning lifecycle, from data preprocessing and explor
 - ⚙️ Developing intelligent applications using Python and modern frameworks.
 - 🚀 Turning experimental models into practical, deployed products.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -124,7 +126,7 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -158,7 +160,7 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Analytics
 
@@ -177,7 +179,7 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🐍 Contribution Snake
 
@@ -187,7 +189,7 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🌱 Currently Exploring
 
@@ -203,7 +205,7 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 - Advanced deep learning architectures.
 - Production-ready AI application development.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
