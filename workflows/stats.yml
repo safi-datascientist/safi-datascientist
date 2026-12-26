@@ -1,0 +1,71 @@
+name: Update profile stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build stat cards
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          mkdir -p assets
+          python3 - <<'PY'
+          import os,json,datetime as dt,urllib.request
+          from xml.sax.saxutils import escape
+          CSS='text{font-family:Segoe UI,Arial,sans-serif;fill:#c0caf5}.f{animation:f 1s ease-out both}@keyframes f{from{opacity:0;transform:translateY(12px)}}.d{stroke-dasharray:1;animation:d 2.5s ease-out both}@keyframes d{from{stroke-dashoffset:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}'
+          def card(n,w,h,title,body):
+              open(f'assets/{n}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}"><style>{CSS}</style><rect width="{w}" height="{h}" rx="10" fill="#1a1b27"/><text x="24" y="34" font-size="18" font-weight="600" style="fill:#70a5fd">{title}</text>{body}</svg>')
+          def T(x,y,s,size=15,a='start',c='#c0caf5',i=0):
+              return f'<text class="f" x="{x}" y="{y}" font-size="{size}" text-anchor="{a}" style="fill:{c};animation-delay:{i*.15}s">{escape(str(s))}</text>'
+          def graph(vals,x,y,w,h):
+              m=max(vals+[1]);p=' '.join(f'{x+i*w/max(len(vals)-1,1):.1f},{y+h-v*h/m:.1f}' for i,v in enumerate(vals))
+              return f'<polygon class="f" points="{x},{y+h} {p} {x+w},{y+h}" fill="#bb9af7" opacity=".25"/><polyline class="d" pathLength="1" points="{p}" fill="none" stroke="#bb9af7" stroke-width="3"/>'
+          def render(u):
+              cc=u['contributionsCollection']['contributionCalendar'];total=cc['totalContributions']
+              days=[d for wk in cc['weeks'] for d in wk['contributionDays']]
+              c=[d['contributionCount'] for d in days]
+              best=run=0
+              for v in c: run=run+1 if v else 0; best=max(best,run)
+              cur=0
+              for v in reversed(c if c[-1] else c[:-1]):
+                  if not v: break
+                  cur+=1
+              repos=u['repositories'];stars=sum(r['stargazerCount'] for r in repos['nodes'])
+              rows=[('Total stars',stars),('Contributions (last year)',total),('Pull requests',u['pullRequests']['totalCount']),('Issues',u['issues']['totalCount']),('Followers',u['followers']['totalCount'])]
+              card('stats',480,210,'GitHub Stats',''.join(T(24,70+i*29,k,i=i)+T(456,70+i*29,v,15,'end','#73daca',i) for i,(k,v) in enumerate(rows)))
+              card('streak',480,210,'GitHub Streak',''.join(T(x,120,v,40,'middle','#bb9af7',i)+T(x,180,k,14,'middle','#73daca',i) for i,(x,k,v) in enumerate([(90,'Contributions',total),(240,'Current streak',cur),(390,'Longest streak',best)]))+'<circle class="d" pathLength="1" cx="240" cy="107" r="44" fill="none" stroke="#70a5fd" stroke-width="5"/>')
+              L={}
+              for r in repos['nodes']:
+                  for e in r['languages']['edges']:
+                      n=e['node'];L.setdefault(n['name'],[0,n['color'] or '#888888']);L[n['name']][0]+=e['size']
+              top=sorted(L.items(),key=lambda k:-k[1][0])[:6];s=sum(v[0] for _,v in top) or 1
+              body='';x=24
+              for i,(n,(v,col)) in enumerate(top):
+                  wd=v/s*592;body+=f'<rect class="f" x="{x:.1f}" y="54" width="{wd:.1f}" height="12" fill="{col}"/>';x+=wd
+                  px,py=24+(i%2)*300,100+(i//2)*30
+                  body+=f'<circle cx="{px+5}" cy="{py-5}" r="6" fill="{col}"/>'+T(px+20,py,f'{n} {v/s*100:.1f}%',i=i)
+              card('languages',640,190,'Most Used Languages',body)
+              months={}
+              for d in days: months[d['date'][:7]]=months.get(d['date'][:7],0)+d['contributionCount']
+              card('profile',1000,220,escape(u['login']),T(24,80,f'{total} contributions in the last year',c='#73daca')+T(24,112,f"{repos['totalCount']} public repos",c='#73daca',i=1)+T(24,144,'Joined GitHub '+u['createdAt'][:10],c='#73daca',i=2)+graph(list(months.values()),380,60,590,125)+T(380,207,min(months),12)+T(970,207,max(months),12,'end'))
+              last=days[-31:]
+              card('activity',1000,260,'Contribution Activity (last 31 days)',graph(c[-31:],40,60,920,160)+T(40,245,last[0]['date'],12)+T(960,245,last[-1]['date'],12,'end')+T(960,34,f'peak: {max(c[-31:])} per day',13,'end','#73daca'))
+          def main():
+              q='query($l:String!){user(login:$l){login createdAt followers{totalCount} pullRequests{totalCount} issues{totalCount} repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){totalCount nodes{stargazerCount languages(first:10){edges{size node{name color}}}}} contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}'
+              r=urllib.request.Request('https://api.github.com/graphql',json.dumps({'query':q,'variables':{'l':os.environ['LOGIN']}}).encode(),{'Authorization':'bearer '+os.environ['TOKEN']})
+              render(json.load(urllib.request.urlopen(r))['data']['user'])
+          if __name__=='__main__': main()
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "Update stats" && git push)
