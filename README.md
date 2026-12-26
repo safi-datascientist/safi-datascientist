@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Hi,%20I'm%20Safi!&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Machine%20Learning%20Engineer%20%7C%20Data%20Scientist&descAlignY=58&descSize=18" width="100%"/>
@@ -165,27 +164,16 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=safi-datascientist&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=safi-datascientist&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=safi-datascientist&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=safi-datascientist&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=safi-datascientist&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=safi-datascientist&theme=tokyonight" width="100%"/>
+<img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=safi-datascientist&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-</div>
+<br/><br/>
 
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=safi-datascientist&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=safi-datascientist&theme=tokyonight" width="100%" alt="Profile Details"/>
 
 </div>
 
