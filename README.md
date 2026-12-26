@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Machine+Learning+Engineer;Data+Scientist;Python+Enthusiast;Building+Intelligent+AI+Applications;Transforming+Data+Into+Insights;Turning+Models+Into+Real-World+Products" />
+<img src="./assets/typing.svg" width="80%" alt="typing"/>
 
 <br/><br/>
 
@@ -13,10 +13,10 @@
 <br/>
 
 <a href="https://safi-data-science-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="./assets/b-portfolio.svg"  alt="b-portfolio"/>
 </a>
 <a href="https://github.com/safi-datascientist">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="./assets/b-github.svg"  alt="b-github"/>
 </a>
 
 <br/><br/>
@@ -25,9 +25,9 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Focus-Machine%20Learning-36BCF7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Building-AI%20Applications-00C7B7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square"/>
+<img src="./assets/b-focus.svg"  alt="b-focus"/>
+<img src="./assets/b-building.svg"  alt="b-building"/>
+<img src="./assets/b-language.svg"  alt="b-language"/>
 
 </div>
 
@@ -57,6 +57,8 @@ I work across the machine learning lifecycle, from data preprocessing and explor
 
 ### 🚦 TrafficVision
 
+<img src="./assets/p-traffic.svg" width="100%" alt="p-traffic"/>
+
 AI-powered traffic sign recognition using ResNet50 to classify 43 GTSRB categories, with Groq AI-generated explanations.
 
 **Tech:** TensorFlow · ResNet50 · FastAPI · Groq
@@ -67,6 +69,8 @@ AI-powered traffic sign recognition using ResNet50 to classify 43 GTSRB categori
 <td width="50%">
 
 ### 📦 SupplyGuard
+
+<img src="./assets/p-supply.svg" width="100%" alt="p-supply"/>
 
 Machine learning system that predicts late supply-chain deliveries using historical purchase-order data.
 
@@ -82,6 +86,8 @@ Machine learning system that predicts late supply-chain deliveries using histori
 
 ### 🚗 CarPulse
 
+<img src="./assets/p-car.svg" width="100%" alt="p-car"/>
+
 Machine learning-powered car price prediction application that estimates vehicle prices based on relevant features.
 
 **Tech:** Python · Machine Learning · FastAPI
@@ -92,6 +98,8 @@ Machine learning-powered car price prediction application that estimates vehicle
 <td width="50%">
 
 ### 📄 ResumeIQ
+
+<img src="./assets/p-resume.svg" width="100%" alt="p-resume"/>
 
 AI-powered resume analyzer that evaluates resumes against job descriptions, identifies skill gaps, and provides improvement insights.
 
@@ -107,6 +115,8 @@ AI-powered resume analyzer that evaluates resumes against job descriptions, iden
 
 ### 🛒 InsightAI
 
+<img src="./assets/p-insight.svg" width="100%" alt="p-insight"/>
+
 Intelligent customer purchase prediction and product recommendation system that helps identify customer buying patterns.
 
 **Tech:** Python · Machine Learning · Recommendation Systems
@@ -117,6 +127,8 @@ Intelligent customer purchase prediction and product recommendation system that 
 <td width="50%">
 
 ### 💡 More Projects
+
+<img src="./assets/p-more.svg" width="100%" alt="p-more"/>
 
 Explore my GitHub repositories for more experiments, machine learning implementations, data science projects, and AI-powered applications.
 
@@ -133,31 +145,25 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 ### Programming Language
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+<img src="./assets/s-lang.svg"  alt="s-lang"/>
 </p>
 
 ### Data Science & Machine Learning
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+<img src="./assets/s-ml.svg" width="70%" alt="s-ml"/>
 </p>
 
 ### Generative AI & AI Agents
 
 <p align="center">
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="./assets/s-genai.svg" width="70%" alt="s-genai"/>
 </p>
 
 ### Development & Deployment
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,react,docker,git,github,vscode&theme=dark"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="./assets/s-dev.svg" width="100%" alt="s-dev"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -166,20 +172,30 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=safi-datascientist&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=safi-datascientist&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="./assets/stats.svg" width="49%" alt="stats"/>
+<img src="./assets/streak.svg" width="49%" alt="streak"/>
 
 <br/><br/>
 
-<img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=safi-datascientist&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img src="./assets/languages.svg" width="65%" alt="languages"/>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=safi-datascientist&theme=tokyonight" width="100%" alt="Profile Details"/>
+<img src="./assets/profile.svg" width="100%" alt="profile"/>
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="./assets/activity.svg" width="100%" alt="activity"/>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
 
 ## 🐍 Contribution Snake
 
@@ -195,7 +211,7 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=700&color=36BCF7&center=true&vCenter=true&width=650&lines=Generative+AI+%26+LLMs;AI+Agents+%26+Multi-Agent+Systems;Model+Context+Protocol+(MCP);Advanced+Deep+Learning;Production-Ready+AI+Applications" />
+<img src="./assets/exploring.svg" width="80%" alt="exploring"/>
 
 </div>
 
@@ -220,11 +236,11 @@ Explore my GitHub repositories for more experiments, machine learning implementa
 <br/>
 
 <a href="https://github.com/safi-datascientist">
-<img src="https://img.shields.io/badge/Explore%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="./assets/b-explore.svg"  alt="b-explore"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=140&section=footer" width="100%"/>
+<img src="./assets/footer.svg" width="100%" alt="footer"/>
 
 </div>
